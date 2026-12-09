@@ -66,7 +66,7 @@
 ## Supported API Providers
 
 > *An OpenAI-compatible API provider is required. Both free and paid options are supported.  
-> See this [list of free LLM APIs](https://github.com/cheahjs/free-llm-api-resources) for alternatives.*
+> See this [list of free LLM APIs](https://github.com/mnfst/awesome-free-llm-apis) for alternatives.*
 
 Tested providers (all offer a free tier as of writing):
 
